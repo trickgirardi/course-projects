@@ -1,9 +1,13 @@
-import './Header.css'
+import { Heading } from "@chakra-ui/react";
 
-export const Header  = () => {
-  return(
-    <div className='header'>
-      Dio Bank
-    </div>
-  )
+interface HeaderProps {
+  title: string;
 }
+
+export const Header = ({ title }: HeaderProps) => {
+  return (
+    <Heading as="h1" size="xl" color="white" textAlign="center" mb={6}>
+      {title}
+    </Heading>
+  );
+};

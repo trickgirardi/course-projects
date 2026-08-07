@@ -1,10 +1,15 @@
 import { Footer } from "./Footer"
 import { Header } from "./Header/Header"
 
-export const Layout = ({ children }: any) => {
+interface LayoutProps {
+  children: React.ReactNode;
+  title?: string;
+}
+
+export const Layout = ({ children, title = "Dio Bank" }: LayoutProps) => {
   return(
     <>
-      <Header />
+      <Header title={title} />
       { children }
       <Footer />
     </>
